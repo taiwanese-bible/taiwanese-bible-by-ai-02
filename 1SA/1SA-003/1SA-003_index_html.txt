@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>1SA-003</title>
+</head>
+<body>
+
+<h1>1SA-003</h1>
+
+<ul>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <li><a href="SENTENCES/">Sentences</a></li>
+  <li><a href="WORDS/">Words</a></li>
+</ul>
+
+</body>
+</html>
